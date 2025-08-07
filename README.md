@@ -22,24 +22,8 @@ Open `index.html` in your browser. No build step required.
 
 ## Screenshots
 
-Add your screenshots into `assets/` and name them like `screenshot-1.png`, `screenshot-2.png`.
-
 ![Calculator screenshot 1](assets/screenshot-1.png)
-![Calculator screenshot 2](assets/screenshot-2.png)
 
-## Demo (GIF)
-
-Place a demo GIF at `assets/demo.gif` and it will render here:
-
-![Calculator demo](assets/demo.gif)
-
-Quick way to create a GIF from a screen recording on macOS:
-
-```bash
-# 1) Record a short .mov with QuickTime Player (File → New Screen Recording)
-# 2) Convert to GIF with ffmpeg (brew install ffmpeg if needed)
-ffmpeg -i demo.mov -vf "fps=20,scale=600:-1:flags=lanczos" -c:v gif assets/demo.gif
-```
 
 ## Features
 
